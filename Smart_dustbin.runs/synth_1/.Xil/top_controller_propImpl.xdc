@@ -1,0 +1,13 @@
+set_property SRC_FILE_INFO {cfile:C:/Users/HP/Documents/vivardo/top_controller/top_controller.srcs/constrs_1/new/pin_assignments.xdc rfile:../../../top_controller.srcs/constrs_1/new/pin_assignments.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN F14 [get_ports CLK_50MHZ]
+set_property src_info {type:XDC file:1 line:5 export:INPUT save:INPUT read:READ} [current_design]
+create_clock -period 20.000 -name sys_clk_pin [get_ports CLK_50MHZ] # 50MHz clock (20ns period)
+set_property src_info {type:XDC file:1 line:8 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN J2 [get_ports RESET]
+set_property src_info {type:XDC file:1 line:17 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN A14 [get_ports TRIG]
+set_property src_info {type:XDC file:1 line:21 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN B14 [get_ports ECHO]
+set_property src_info {type:XDC file:1 line:33 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN A16 [get_ports SERVO_PWM]

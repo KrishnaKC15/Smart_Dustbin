@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov  7 16:13:51 2025
+# Process ID         : 7744
+# Current directory  : C:/Users/HP/Documents/vivardo/top_controller/top_controller.runs/synth_1
+# Command line       : vivado.exe -log top_controller.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_controller.tcl
+# Log file           : C:/Users/HP/Documents/vivardo/top_controller/top_controller.runs/synth_1/top_controller.vds
+# Journal file       : C:/Users/HP/Documents/vivardo/top_controller/top_controller.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-5R7O5I8N
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 255H
+# CPU Frequency      : 3686 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 16
+# Host memory        : 33715 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35863 MB
+# Available Virtual  : 21889 MB
+#-----------------------------------------------------------
+source top_controller.tcl -notrace
